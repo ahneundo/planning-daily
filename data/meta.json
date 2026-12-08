@@ -7,7 +7,7 @@
  "team": "하나캐피탈 기획팀",
  "news_title": "업계·정책 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_planning_daily",
  "send_at": "08:00",
  "web_url": "https://ahneundo.github.io/planning-daily",
  "hub_url": ""
